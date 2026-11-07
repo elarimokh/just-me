@@ -1,0 +1,284 @@
+{
+  "place": 74116618464950,
+  "exported": "2026-11-07 03:55 UTC",
+  "scripts": [
+    {
+      "robloxPath": "ServerScriptService.Bootstrap",
+      "class": "Script",
+      "file": "src/ServerScriptService/Bootstrap.server.luau",
+      "bytes": 1010,
+      "enabled": true,
+      "runContext": "Legacy",
+      "verified": true
+    },
+    {
+      "robloxPath": "ServerScriptService.Services.DataService",
+      "class": "ModuleScript",
+      "file": "src/ServerScriptService/Services/DataService.luau",
+      "bytes": 9271,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ServerScriptService.Services.CurrencyService",
+      "class": "ModuleScript",
+      "file": "src/ServerScriptService/Services/CurrencyService.luau",
+      "bytes": 3051,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ServerScriptService.Services.PetService",
+      "class": "ModuleScript",
+      "file": "src/ServerScriptService/Services/PetService.luau",
+      "bytes": 6158,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ServerScriptService.Services.PetAIService",
+      "class": "ModuleScript",
+      "file": "src/ServerScriptService/Services/PetAIService.luau",
+      "bytes": 10632,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ServerScriptService.Services.EggService",
+      "class": "ModuleScript",
+      "file": "src/ServerScriptService/Services/EggService.luau",
+      "bytes": 6929,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ServerScriptService.Services.InventoryService",
+      "class": "ModuleScript",
+      "file": "src/ServerScriptService/Services/InventoryService.luau",
+      "bytes": 1684,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ServerScriptService.Services.ShopService",
+      "class": "ModuleScript",
+      "file": "src/ServerScriptService/Services/ShopService.luau",
+      "bytes": 2120,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ServerScriptService.Services.TaskService",
+      "class": "ModuleScript",
+      "file": "src/ServerScriptService/Services/TaskService.luau",
+      "bytes": 6915,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ServerScriptService.Services.CustomerService",
+      "class": "ModuleScript",
+      "file": "src/ServerScriptService/Services/CustomerService.luau",
+      "bytes": 11274,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ServerScriptService.Services.MonetizationService",
+      "class": "ModuleScript",
+      "file": "src/ServerScriptService/Services/MonetizationService.luau",
+      "bytes": 1736,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ServerScriptService.Services.ShowcaseService",
+      "class": "ModuleScript",
+      "file": "src/ServerScriptService/Services/ShowcaseService.luau",
+      "bytes": 8223,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ServerScriptService.Services.EconomyTracker",
+      "class": "ModuleScript",
+      "file": "src/ServerScriptService/Services/EconomyTracker.luau",
+      "bytes": 5729,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ServerScriptService.Services.BayService",
+      "class": "ModuleScript",
+      "file": "src/ServerScriptService/Services/BayService.luau",
+      "bytes": 16674,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ServerScriptService.Services.GroomingService",
+      "class": "ModuleScript",
+      "file": "src/ServerScriptService/Services/GroomingService.luau",
+      "bytes": 8414,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ReplicatedStorage.Shared.Config.PetConfig",
+      "class": "ModuleScript",
+      "file": "src/ReplicatedStorage/Shared/Config/PetConfig.luau",
+      "bytes": 989,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ReplicatedStorage.Shared.Config.EggConfig",
+      "class": "ModuleScript",
+      "file": "src/ReplicatedStorage/Shared/Config/EggConfig.luau",
+      "bytes": 1567,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ReplicatedStorage.Shared.Config.ItemConfig",
+      "class": "ModuleScript",
+      "file": "src/ReplicatedStorage/Shared/Config/ItemConfig.luau",
+      "bytes": 1346,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ReplicatedStorage.Shared.Config.EconomyConfig",
+      "class": "ModuleScript",
+      "file": "src/ReplicatedStorage/Shared/Config/EconomyConfig.luau",
+      "bytes": 2000,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "ReplicatedStorage.Shared.Config.GroomingConfig",
+      "class": "ModuleScript",
+      "file": "src/ReplicatedStorage/Shared/Config/GroomingConfig.luau",
+      "bytes": 698,
+      "enabled": null,
+      "runContext": null,
+      "verified": true
+    },
+    {
+      "robloxPath": "StarterPlayer.StarterPlayerScripts.ClientController",
+      "class": "LocalScript",
+      "file": "src/StarterPlayer/StarterPlayerScripts/ClientController.client.luau",
+      "bytes": 13476,
+      "enabled": true,
+      "runContext": "Legacy",
+      "verified": true
+    },
+    {
+      "robloxPath": "StarterPlayer.StarterPlayerScripts.CameraController",
+      "class": "LocalScript",
+      "file": "src/StarterPlayer/StarterPlayerScripts/CameraController.client.luau",
+      "bytes": 580,
+      "enabled": true,
+      "runContext": "Legacy",
+      "verified": true
+    },
+    {
+      "robloxPath": "StarterPlayer.StarterPlayerScripts.InteractionController",
+      "class": "LocalScript",
+      "file": "src/StarterPlayer/StarterPlayerScripts/InteractionController.client.luau",
+      "bytes": 2021,
+      "enabled": true,
+      "runContext": "Legacy",
+      "verified": true
+    },
+    {
+      "robloxPath": "StarterPlayer.StarterPlayerScripts.PetVisualController",
+      "class": "LocalScript",
+      "file": "src/StarterPlayer/StarterPlayerScripts/PetVisualController.client.luau",
+      "bytes": 1607,
+      "enabled": true,
+      "runContext": "Legacy",
+      "verified": true
+    },
+    {
+      "robloxPath": "StarterPlayer.StarterPlayerScripts.HudScaler",
+      "class": "LocalScript",
+      "file": "src/StarterPlayer/StarterPlayerScripts/HudScaler.client.luau",
+      "bytes": 2738,
+      "enabled": true,
+      "runContext": "Legacy",
+      "verified": true
+    },
+    {
+      "robloxPath": "StarterPlayer.StarterPlayerScripts.PetAnimationController",
+      "class": "LocalScript",
+      "file": "src/StarterPlayer/StarterPlayerScripts/PetAnimationController.client.luau",
+      "bytes": 11004,
+      "enabled": true,
+      "runContext": "Legacy",
+      "verified": true
+    },
+    {
+      "robloxPath": "StarterPlayer.StarterPlayerScripts.GroomingController",
+      "class": "LocalScript",
+      "file": "src/StarterPlayer/StarterPlayerScripts/GroomingController.client.luau",
+      "bytes": 15152,
+      "enabled": true,
+      "runContext": "Legacy",
+      "verified": true
+    }
+  ],
+  "remotes": [
+    {
+      "class": "RemoteEvent",
+      "path": "ReplicatedStorage.Remotes.PetAction"
+    },
+    {
+      "class": "RemoteEvent",
+      "path": "ReplicatedStorage.Remotes.ShopAction"
+    },
+    {
+      "class": "RemoteEvent",
+      "path": "ReplicatedStorage.Remotes.EggAction"
+    },
+    {
+      "class": "RemoteEvent",
+      "path": "ReplicatedStorage.Remotes.DataUpdate"
+    },
+    {
+      "class": "RemoteEvent",
+      "path": "ReplicatedStorage.Remotes.Notify"
+    },
+    {
+      "class": "RemoteEvent",
+      "path": "ReplicatedStorage.Remotes.OpenPersonalShop"
+    },
+    {
+      "class": "RemoteEvent",
+      "path": "ReplicatedStorage.Remotes.BayAction"
+    },
+    {
+      "class": "RemoteEvent",
+      "path": "ReplicatedStorage.Remotes.GroomAction"
+    }
+  ],
+  "errors": []
+}
